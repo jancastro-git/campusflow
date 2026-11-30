@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tapahtumat, jotka olet merkinnyt kiinnostaviksi.">
+    <meta name="author" content="Jan Castro">
+    <title>Omat tapahtumat | CampusFlow</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body data-page="omat">
+    <a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="img/logo.svg" alt="" width="40" height="40">
+                <span>CampusFlow <span class="brand-campus">· Pasila</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Päävalikko">
+                <ul>
+                    <li><a href="index.html">Tapahtumat</a></li>
+                    <li><a href="omat.html" aria-current="page">Omat tapahtumat</a></li>
+                    <li><a href="tietoa.html">Tietoa palvelusta</a></li>
+                    <li><a href="../../index.html">← CampusConnect</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="sisalto">
+        <h1>Omat tapahtumat</h1>
+        <p class="lead">Tässä näkyvät tapahtumat, jotka olet merkinnyt kiinnostaviksi. Merkinnät tallentuvat tähän selaimeen.</p>
+
+        <h2>Merkityt tapahtumat</h2>
+        <noscript>
+            <p>Tapahtumat näkyvät vain, kun JavaScript on käytössä selaimessasi.</p>
+        </noscript>
+        <ul class="event-list" id="own-list" hidden></ul>
+
+        <div class="empty-state" id="empty-state" hidden>
+            <p>Et ole vielä merkinnyt yhtään tapahtumaa kiinnostavaksi.</p>
+            <a class="button button-secondary" href="index.html">Selaa kampuksen tapahtumia</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>CampusFlow · Haaga-Helian Pasilan kampus · Ensimmäinen versio, kurssityö 2026. Palvelun tapahtumat ovat kuvitteellisia esimerkkejä.</p>
+    </footer>
+
+</body>
+
+</html>

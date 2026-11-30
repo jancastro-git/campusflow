@@ -1,0 +1,464 @@
+/* CampusFlow – ensimmäinen versio
+   Värit ja typografia osion 3.2 visuaalisten ratkaisujen mukaan */
+
+:root {
+    color-scheme: light dark;
+    --primary: #005a9c;
+    --secondary: #0e7468;
+    --accent: #f2a93b;
+    --success: #1f7a45;
+    --background: #f6f6fb;
+    --surface: #ffffff;
+    --text: #1e2230;
+    --muted: #5a6072;
+    --border: #d9dce6;
+    --radius: 12px;
+    --link: #005a9c;
+    --header-bg: #005a9c;
+    --success-text: #1f7a45;
+    --success-bg: #eef7f1;
+    --heading-font: "Poppins", Arial, sans-serif;
+    --body-font: "Inter", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--body-font);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--link);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Hyppylinkki näppäimistön käyttäjille */
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -4rem;
+    padding: 0.5rem 1rem;
+    background-color: var(--surface);
+    color: var(--link);
+    font-weight: 600;
+    border-radius: var(--radius);
+    z-index: 10;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* Yläpalkki ja navigaatio */
+.site-header {
+    background-color: var(--header-bg);
+    color: #ffffff;
+}
+
+.header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: var(--heading-font);
+    font-size: 1.375rem;
+    font-weight: 700;
+}
+
+.brand img {
+    border-radius: 10px;
+    border: 2px solid #ffffff;
+}
+
+.brand-campus {
+    font-weight: 400;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.main-nav a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 999px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.main-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.main-nav a[aria-current="page"] {
+    background-color: #ffffff;
+    color: #005a9c;
+}
+
+/* Sisältö */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 3rem;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    line-height: 1.25;
+    margin: 0 0 0.5rem;
+}
+
+h1 {
+    font-size: 1.75rem;
+}
+
+h2 {
+    font-size: 1.375rem;
+    margin-top: 2rem;
+}
+
+h3 {
+    font-size: 1.125rem;
+}
+
+.lead {
+    color: var(--muted);
+    margin-top: 0;
+    max-width: 60ch;
+}
+
+/* Tapahtumalista */
+.event-list {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.event-card {
+    position: relative;
+    height: 100%;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem;
+    transition: box-shadow 0.15s;
+}
+
+.event-card:hover {
+    box-shadow: 0 4px 14px rgba(30, 34, 48, 0.12);
+}
+
+.event-card h3 {
+    margin: 0.5rem 0 0.25rem;
+}
+
+.event-card h3 a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+/* Koko kortti on klikattava, mutta linkkiteksti on otsikko */
+.event-card h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius);
+}
+
+.event-card h3 a:hover {
+    color: var(--link);
+    text-decoration: underline;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.organizer {
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+
+.meta {
+    margin: 0;
+    color: var(--muted);
+}
+
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+/* Merkit */
+.tag {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 6px;
+    background-color: var(--secondary);
+    color: #ffffff;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.badge-alone {
+    border: 1px solid var(--success-text);
+    color: var(--success-text);
+    background-color: var(--success-bg);
+}
+
+.badge-interest {
+    background-color: var(--accent);
+    color: #1e2230;
+}
+
+/* Tapahtuman tiedot */
+.back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.event-details {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    max-width: 640px;
+}
+
+.event-details h1 {
+    margin-top: 0.75rem;
+}
+
+.details-list {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.25rem 1rem;
+    margin: 1rem 0;
+}
+
+.details-list dt {
+    font-weight: 600;
+}
+
+.details-list dd {
+    margin: 0;
+}
+
+.alone-box {
+    border: 1px solid var(--success-text);
+    background-color: var(--success-bg);
+    border-radius: var(--radius);
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.alone-box h2 {
+    font-size: 1.125rem;
+    margin: 0 0 0.25rem;
+    color: var(--success-text);
+}
+
+.alone-box p {
+    margin: 0;
+}
+
+.interest-count {
+    color: var(--muted);
+}
+
+/* Painikkeet */
+.button {
+    display: inline-block;
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 2px solid var(--accent);
+    border-radius: var(--radius);
+    background-color: var(--accent);
+    color: #1e2230;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #e39a2c;
+}
+
+.button[aria-pressed="true"] {
+    background-color: var(--surface);
+    color: var(--text);
+}
+
+.button-secondary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+    width: auto;
+}
+
+.button-secondary:hover {
+    background-color: #004a80;
+}
+
+.status {
+    min-height: 1.5rem;
+    margin: 0.75rem 0 0;
+    color: var(--success-text);
+    font-weight: 600;
+}
+
+/* Tyhjä tila Omat tapahtumat -sivulla */
+.empty-state {
+    background-color: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* Tietoa-sivu */
+.about-figure {
+    margin: 1.5rem 0;
+}
+
+.about-figure img {
+    display: block;
+    border-radius: var(--radius);
+}
+
+.about-figure figcaption {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+.steps {
+    padding-left: 1.25rem;
+}
+
+.steps li {
+    margin-bottom: 0.5rem;
+}
+
+/* Alatunniste */
+.site-footer {
+    border-top: 1px solid var(--border);
+    background-color: var(--surface);
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+
+.site-footer p {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Leveämmät näytöt */
+@media (min-width: 700px) {
+    .event-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .button {
+        width: auto;
+        min-width: 14rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width: 1000px) {
+    .event-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Tumma teema, kun käyttäjän laite on tummassa tilassa */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #14161f;
+        --surface: #1e2230;
+        --text: #eceef4;
+        --muted: #b4b9c7;
+        --border: #3a4054;
+        --link: #8cc8ff;
+        --header-bg: #00487d;
+        --success-text: #7fd8a1;
+        --success-bg: #17291f;
+    }
+
+    .event-card:hover {
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* Vähennetty liike */
+@media (prefers-reduced-motion: reduce) {
+    .event-card {
+        transition: none;
+    }
+}

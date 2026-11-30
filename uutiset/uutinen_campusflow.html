@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CampusFlow on mobiilipalvelu, joka kokoaa Pasilan kampuksen tapahtumat yhteen syötteeseen ja kertoo, mihin voi mennä myös yksin.">
+    <meta name="author" content="Jan Castro">
+    <title>CampusFlow kokoaa kampuksen tapahtumat yhteen | CampusConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#0079C2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="style_uutiset.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- ylätunniste ja linkki takaisin uutisiin -->
+        <a href="../uutiset.html" aria-label="Takaisin uutisiin">&lt;</a>
+    </header>
+
+    <main>
+        <article>
+
+            <h1>Uusi CampusFlow madaltaa kynnystä lähteä mukaan kampuksen tapahtumiin</h1>
+
+            <p>Pasilan kampuksella järjestetään joka viikko lautapeli-iltoja, yritysvierailuja ja opintopiirejä, mutta moni uusi opiskelija kuulee niistä vasta jälkikäteen. <span class="coloraccent">CampusFlow</span> on mobiilipalvelu, joka kokoaa tapahtumat yhteen syötteeseen ja kertoo, mihin voi mennä myös yksin.</p>
+
+            <div class="flex-container">
+                <section>
+                    <h2>Miksi tapahtumat jäävät väliin?</h2>
+                    <p>Tapahtumista kerrotaan nyt monessa eri paikassa. Ainejärjestöillä on omat kanavansa, tutorit viestivät ryhmissä ja uraneuvonta omilla sivuillaan. Ensimmäisen vuoden opiskelijan on vaikea pysyä tässä mukana, eikä aina ole selvää, onko tapahtuma tarkoitettu juuri hänelle.</p>
+                    <p>Suurin este ei kuitenkaan ole tiedon puute. Kynnys lähteä paikalle on korkeimmillaan silloin, kun ei vielä tunne ketään.</p>
+                </section>
+
+                <img class="cafe" src="kuvat_uutiset/campusflow_syote.png" alt="CampusFlow-sovelluksen syötenäkymä, jossa on neljä tapahtumakorttia. Ylimpänä on Lautapeli-ilta, jossa on merkintä Sopii yksin tuleville.">
+
+            </div>
+
+            <section>
+                <h2>Näin CampusFlow toimii</h2>
+                <ul>
+                    <li>Syöte jakaa tapahtumat kahteen välilehteen. Tällä viikolla näyttää lähipäivien tapahtumat ja Tulossa seuraavat kolme kuukautta.</li>
+                    <li>Suodattimilla tapahtumat voi rajata sosiaalisiin, ammatillisiin ja opiskeluun liittyviin.</li>
+                    <li>Sopii yksin tuleville -merkki kertoo, että paikalla on tutor vastassa esittelemässä uudet tulijat muille.</li>
+                    <li>Kiinnostaa-painikkeella tapahtuman voi merkitä itselleen ja valita, milloin palvelu muistuttaa siitä.</li>
+                    <li>Merkinnän voi perua milloin tahansa, jos suunnitelmat muuttuvat.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Testattu opiskelijoilla</h2>
+                <p>Palvelusta tehtiin Google Stitchillä klikattava prototyyppi, jota testattiin opiskelijoilla. Testaajat löysivät tapahtumat ja merkitsivät ne kiinnostaviksi ilman apua. Yksi havainto johti korjaukseen. Kiinnostaa-merkintä katosi, kun käyttäjä vaihtoi välilehteä, joten merkinnän perumista ei päässyt kokeilemaan. Nyt merkintä pysyy näkyvissä, kunnes käyttäjä peruu sen itse.</p>
+
+                <figure>
+                    <blockquote class="quote">
+                        <p>Halusin tehdä palvelun, joka vastaa yhteen kysymykseen. Voinko mennä tähän, vaikka en tunne siellä ketään? Kun vastaus on kyllä, lähteminen on paljon helpompaa.</p>
+                    </blockquote>
+                    <figcaption>Jan Castro, CampusFlow-palvelun kehittäjä</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>Mitä seuraavaksi?</h2>
+                <p>Seuraavaksi CampusFlow rakennetaan toimivaksi verkkopalveluksi. Silloin palvelu muistaa käyttäjän merkinnät kaikissa näkymissä, ja suodattimet alkavat toimia. Valmis palvelu julkaistaan osana CampusConnect-alustaa.</p>
+                <p><a href="../palvelut/campusflow/index.html">Avaa CampusFlow-palvelu</a></p>
+            </section>
+
+        </article>
+    </main>
+
+    <footer>
+        <!-- alatunniste ja CampusConnectin linkit -->
+        <a href="../index.html"><span class="material-symbols-outlined">home</span><br> Koti</a>
+        <a href=""><span class="material-symbols-outlined">calendar_month</span><br> Tapahtumat</a>
+        <a href="../uutiset.html"><span class="material-symbols-outlined">newspaper</span><br> Uutiset</a>
+        <a href="../palvelut.html"><span class="material-symbols-outlined">home_repair_service</span><br> Palvelut</a>
+        <a href=""><span class="material-symbols-outlined">account_circle</span><br> Profiili</a>
+    </footer>
+
+</body>
+
+</html>
